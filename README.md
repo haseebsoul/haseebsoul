@@ -39,11 +39,22 @@ I'm **Muhammad Haseeb Khan**, a Computer Science student at **COMSATS University
       width="180"
       alt="Cisco Networking Academy — Computer Hardware Basics verified badge">
   </a>
+  <a href="https://www.credly.com/badges/f848fd58-7b3f-493f-a300-1b51517be735/public_url" target="_blank" rel="noopener noreferrer">
+    <img
+      src="https://images.credly.com/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png"
+      width="180"
+      alt="Cisco Networking Academy — Introduction to Cybersecurity verified badge">
+  </a>
 </p>
 
 <p align="center">
   <strong>Computer Hardware Basics</strong><br>
   Cisco Networking Academy · <a href="https://www.credly.com/earner/earned/share/089e9ea6-ef02-4586-925e-9f0761c1fd82">View verified credential</a>
+</p>
+
+<p align="center">
+  <strong>Introduction to Cybersecurity</strong><br>
+  Cisco Networking Academy · <a href="https://www.credly.com/badges/f848fd58-7b3f-493f-a300-1b51517be735/public_url">View verified credential</a>
 </p>
 
 ## 🤝 Let's Connect!
