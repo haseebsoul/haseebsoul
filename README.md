@@ -37,16 +37,16 @@ I'm **Muhammad Haseeb Khan**, a Computer Science student at **COMSATS University
 
 <p align="center">
   <a href="https://www.credly.com/earner/earned/share/089e9ea6-ef02-4586-925e-9f0761c1fd82" target="_blank" rel="noopener noreferrer">
-    <img
-      src="badges/computer-hardware-basics.png"
-      width="180"
-      alt="Cisco Networking Academy — Computer Hardware Basics verified badge">
+    <img src="badges/computer-hardware-basics.png" width="180" alt="Cisco Networking Academy — Computer Hardware Basics verified badge">
   </a>
   <a href="https://www.credly.com/badges/f848fd58-7b3f-493f-a300-1b51517be735/public_url" target="_blank" rel="noopener noreferrer">
-    <img
-      src="https://images.credly.com/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png"
-      width="180"
-      alt="Cisco Networking Academy — Introduction to Cybersecurity verified badge">
+    <img src="https://images.credly.com/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="180" alt="Cisco Networking Academy — Introduction to Cybersecurity verified badge">
+  </a>
+  <a href="https://www.credly.com/badges/f10c3b7a-df35-4caa-be5f-ddf9dcc5c2e5/linked_in_profile" target="_blank" rel="noopener noreferrer">
+    <img src="badges/mongodb-overview-core-concepts.png" width="180" alt="MongoDB Overview: Core Concepts and Architecture badge">
+  </a>
+  <a href="https://www.skills.google/public_profiles/c3a8aac0-d074-4114-8955-683dfc295693/badges/30144725" target="_blank" rel="noopener noreferrer">
+    <img src="badges/build-your-first-agent-adk.jpg" width="180" alt="Google Cloud — Build Your First Agent with Agent Development Kit (ADK) badge">
   </a>
 </p>
 
@@ -58,6 +58,16 @@ I'm **Muhammad Haseeb Khan**, a Computer Science student at **COMSATS University
 <p align="center">
   <strong>Introduction to Cybersecurity</strong><br>
   Cisco Networking Academy · <a href="https://www.credly.com/badges/f848fd58-7b3f-493f-a300-1b51517be735/public_url">View verified credential</a>
+</p>
+
+<p align="center">
+  <strong>MongoDB Overview: Core Concepts and Architecture</strong><br>
+  MongoDB · <a href="https://www.credly.com/badges/f10c3b7a-df35-4caa-be5f-ddf9dcc5c2e5/linked_in_profile">View verified credential</a>
+</p>
+
+<p align="center">
+  <strong>Build Your First Agent with Agent Development Kit (ADK)</strong><br>
+  Google Cloud · <a href="https://www.skills.google/public_profiles/c3a8aac0-d074-4114-8955-683dfc295693/badges/30144725">View badge</a>
 </p>
 
 ## 🤝 Let's Connect!
