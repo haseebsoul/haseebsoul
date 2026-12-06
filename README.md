@@ -33,7 +33,7 @@ I'm **Muhammad Haseeb Khan**, a Computer Science student at **COMSATS University
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
 </p>
 
-## 🏆 Badges
+## 🏆 Badges & Certifications
 
 <p align="center">
   <a href="https://www.credly.com/earner/earned/share/089e9ea6-ef02-4586-925e-9f0761c1fd82" target="_blank" rel="noopener noreferrer">
@@ -47,6 +47,12 @@ I'm **Muhammad Haseeb Khan**, a Computer Science student at **COMSATS University
   </a>
   <a href="https://www.skills.google/public_profiles/c3a8aac0-d074-4114-8955-683dfc295693/badges/30144725" target="_blank" rel="noopener noreferrer">
     <img src="badges/build-your-first-agent-adk.jpg" width="180" alt="Google Cloud — Build Your First Agent with Agent Development Kit (ADK) badge">
+  </a>
+  <a href="https://www.skills.google/public_profiles/c3a8aac0-d074-4114-8955-683dfc295693/badges/30144444" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Google_Cloud-Introduction_to_Generative_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud — Introduction to Generative AI completion badge">
+  </a>
+  <a href="https://www.skills.google/public_profiles/c3a8aac0-d074-4114-8955-683dfc295693/badges/30144584" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Google_Cloud-Introduction_to_Large_Language_Models-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud — Introduction to Large Language Models completion badge">
   </a>
 </p>
 
@@ -68,6 +74,16 @@ I'm **Muhammad Haseeb Khan**, a Computer Science student at **COMSATS University
 <p align="center">
   <strong>Build Your First Agent with Agent Development Kit (ADK)</strong><br>
   Google Cloud · <a href="https://www.skills.google/public_profiles/c3a8aac0-d074-4114-8955-683dfc295693/badges/30144725">View badge</a>
+</p>
+
+<p align="center">
+  <strong>Introduction to Generative AI</strong><br>
+  Google Cloud · <a href="https://www.skills.google/public_profiles/c3a8aac0-d074-4114-8955-683dfc295693/badges/30144444">View badge</a>
+</p>
+
+<p align="center">
+  <strong>Introduction to Large Language Models</strong><br>
+  Google Cloud · <a href="https://www.skills.google/public_profiles/c3a8aac0-d074-4114-8955-683dfc295693/badges/30144584">View badge</a>
 </p>
 
 ## 🤝 Let's Connect!
