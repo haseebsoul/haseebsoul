@@ -1,3 +1,5 @@
+![Muhammad Haseeb Khan Dashboard](docs/dashboard.svg)
+
 # 👋 Hello World! 🌍
 
 I'm **Muhammad Haseeb Khan**, a Computer Science student at **COMSATS University Islamabad, Abbottabad Campus**, Pakistan.
