@@ -56,6 +56,12 @@ I'm **Muhammad Haseeb Khan**, a Computer Science student at **COMSATS University
   <a href="https://www.skills.google/public_profiles/c3a8aac0-d074-4114-8955-683dfc295693/badges/30144584" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Google_Cloud-Introduction_to_Large_Language_Models-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud — Introduction to Large Language Models completion badge">
   </a>
+  <a href="https://coursera.org/verify/BSIPJRL07QJ7" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Meta-Introduction_to_Front--End_Development-0668E1?style=for-the-badge&logo=meta&logoColor=white" alt="Meta — Introduction to Front-End Development certificate (Coursera)">
+  </a>
+  <a href="https://coursera.org/verify/9S2FBURHWC0N" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Meta-HTML_and_CSS_in_Depth-0668E1?style=for-the-badge&logo=meta&logoColor=white" alt="Meta — HTML and CSS in Depth certificate (Coursera)">
+  </a>
 </p>
 
 <p align="center">
@@ -86,6 +92,16 @@ I'm **Muhammad Haseeb Khan**, a Computer Science student at **COMSATS University
 <p align="center">
   <strong>Introduction to Large Language Models</strong><br>
   Google Cloud · <a href="https://www.skills.google/public_profiles/c3a8aac0-d074-4114-8955-683dfc295693/badges/30144584">View badge</a>
+</p>
+
+<p align="center">
+  <strong>Introduction to Front-End Development</strong><br>
+  Meta · Coursera · <a href="https://coursera.org/verify/BSIPJRL07QJ7">View verified certificate</a>
+</p>
+
+<p align="center">
+  <strong>HTML and CSS in Depth</strong><br>
+  Meta · Coursera · <a href="https://coursera.org/verify/9S2FBURHWC0N">View verified certificate</a>
 </p>
 
 ## 🤝 Let's Connect!
